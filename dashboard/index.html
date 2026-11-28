@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Token Radar — pre-token protocols ranked by implied value</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<a class="skip" href="#board">Skip to the board</a>
+<header class="top">
+  <div class="brand"><span class="mark" aria-hidden="true">◉</span><span class="brand-name">Token Radar</span><span class="brand-sub">which pre-token protocol is worth farming next</span></div>
+  <div class="top-meta" id="top-meta"><span>Snapshot loading…</span></div>
+</header>
+<main id="board" tabindex="-1" aria-busy="true"></main>
+<section class="method" aria-label="How this radar works">
+  <h2>How the ranking works</h2>
+  <p><strong>Implied value</strong> is what a protocol's token would be worth if the protocol's record stayed as it is. It is the radar's own claim, never a prediction that a token will be issued, or when.</p>
+  <p>For each protocol: <strong>base = TVL × comparable multiple</strong>, where the multiple is the median market-cap / TVL of the live-token protocols in the same category (at least 4 of them, otherwise the median across every live-token protocol), clamped to 0.05–1.5. Then <strong>implied = base × (1 + clamped 7-day growth × 0.5) × maturity</strong>, where maturity runs 0.6–1.0 with the protocol's age, capped at 3 years; an unknown age counts as 365 days. Nothing is hard-coded by name: the same arithmetic scores every row, and the multiples come from this snapshot itself.</p>
+  <p><strong>“Pre-token” means the protocol's DefiLlama record carries no token</strong> — no market cap, no CoinGecko id, no symbol. That is a statement about the record, never proof the protocol has no token. Wrapped, staked and bridged products of tokens that already trade are left out of the ranking, as are exchanges and versioned pools. Protocols whose token already trades are set aside on the Live token tab with their market cap, never mixed into the ranking.</p>
+  <p><strong>Farm plans</strong> are derived from each protocol's own record — its category, its chains, its TVL and its age — and every step states what it costs and how long it takes. Airdrops are never guaranteed: never pay anyone to claim for you, and claim only from the link the protocol itself publishes.</p>
+  <p class="fine">Data: DefiLlama protocol index, snapshot 2026-11-14. Model radar-2. The board covers the whole 40-protocol watchlist plus every other rankable pre-token protocol in the snapshot.</p>
+</section>
+<footer class="foot"><span>Token Radar · model radar-2 · snapshot 2026-11-14 · DefiLlama</span></footer>
+<script src="../data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
